@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <!-- Icon -->
+    <link rel="icon" href="assets/logo.png" />
+
+    <link rel="stylesheet" href="style.css" />
+    <title>Portfolio</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="assets/logo.png" alt="logo" />
+        <a href="/">Henrique Augusto</a>
+      </div>
+
+      <nav>
+        <a href="#">Início</a>
+        <a href="#about">Sobre</a>
+        <a href="#skill">Habilidade</a>
+        <a href="#project">Projeto</a>
+        <a href="#contact">Contato</a>
+      </nav>
+
+      <div class="extra-nav">
+        <button id="btn-contact">Entrar em Contato</button>
+      </div>
+
+      <div id="menu" class="hamburger-menu">
+        <svg
+          width="35px"
+          height="35px"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M4 18L20 18"
+            stroke="#ffffff"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+          <path
+            d="M4 12L20 12"
+            stroke="#ffffff"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+          <path
+            d="M4 6L20 6"
+            stroke="#ffffff"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+
+      <!-- Mobile Nav -->
+      <div id="nav-mobile" class="mobile-nav">
+        <div id="close-mobile" class="close">
+          <svg
+            width="800px"
+            height="800px"
+            viewBox="0 0 32 32"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <defs>
+              <style>
+                .cls-1 {
+                  fill: none;
+                  stroke: #ffffff;
+                  stroke-linecap: round;
+                  stroke-linejoin: round;
+                  stroke-width: 2px;
+                }
+              </style>
+            </defs>
+
+            <title />
+
+            <g id="cross">
+              <line class="cls-1" x1="7" x2="25" y1="7" y2="25" />
+
+              <line class="cls-1" x1="7" x2="25" y1="25" y2="7" />
+            </g>
+          </svg>
+        </div>
+        <ul>
+          <li><a class="nav-link" href="#">Início</a></li>
+          <li><a class="nav-link" href="#about">Sobre</a></li>
+          <li><a class="nav-link" href="#skill">Habilidades</a></li>
+          <li><a class="nav-link" href="#project">Projeto</a></li>
+          <li><a class="nav-link" href="#contact">Contato</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="content">
+          <svg viewBox="0 0 1500 500" data-aos="fade-down">
+            <text x="50%" y="50%" text-anchor="middle">Henrique Augusto</text>
+          </svg>
+          <h1 data-aos="zoom-in-up">
+            Fornecendo soluções de front-end personalizadas que <span>Destaque-se</span>
+          </h1>
+          <button id="btn-work" data-aos="zomm-out">
+            <span>Mostrar meu Trabalho</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <div class="content">
+          <h1 data-aos="zoom-in-down" data-aos-delay="300" class="title">
+            Sobre mim
+          </h1>
+          <div class="about-me">
+            <div data-aos="zoom-out-right" data-aos-delay="300" class="profile">
+              <div class="image-box">
+                <img src="assets/henrique.png" alt="profile" />
+              </div>
+            </div>
+
+            <div
+              data-aos="zoom-in-left"
+              data-aos-delay="300"
+              class="description"
+            >
+              <div class="name-role">
+                <h1>Henrique Augusto</h1>
+                <div class="role">
+                  <h2>Front-End Developer</h2>
+                </div>
+              </div>
+              <p>
+                Sou um desenvolvedor em formação, atualmente focado em Front-End, criando interfaces modernas, responsivas e bem estruturadas com HTML, CSS e JavaScript. Estou em constante evolução, praticando em meus próprios projetos e buscando transformar a teoria em aplicações práticas que demonstrem minhas habilidades técnicas e atenção aos detalhes. <br />
+                <br />
+                Minha jornada na área de tecnologia começou com a curiosidade de entender como as coisas funcionam nos bastidores, e hoje meu objetivo é crescer consistentemente nesse campo. Tenho experiência com React, Java e conhecimento básico de back-end, bancos de dados e lógica de programação, o que fortalece minha base e amplia minha visão do desenvolvimento completo de aplicações.<br />
+                <br />
+                Meu objetivo é me tornar um desenvolvedor Full Stack, aprendendo continuamente e aplicando na prática tudo o que estudo. Valorizo ​​disciplina, consistência e aprimoramento diário, sempre buscando criar projetos cada vez mais completos, funcionais e visualmente bem construídos.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skill" class="skill">
+      <div class="container">
+        <div class="content">
+          <h1 data-aos="zoom-in-down" data-aos-delay="300" class="title">
+            Habilidades
+          </h1>
+
+          <div class="skills" data-aos-delay="500">
+            <div data-aos="zoom-in-down" class="skill-box">
+              <img src="assets/icon/html5.svg" alt="html" />
+            </div>
+            <div data-aos="zoom-in-down" class="skill-box">
+              <img src="assets/icon/css3.svg" alt="css" />
+            </div>
+            <div data-aos="zoom-in-down" class="skill-box">
+              <img src="assets/icon/javascript.svg" alt="javascript" />
+            </div>
+            <div data-aos="zomm-in-down" class="skill-box">
+              <img src="assets/icon/java.svg" alt="java" />
+            </div>
+            <div data-aos="zoom-in-down" class="skill-box">
+              <img src="assets/icon/react.svg" alt="react" />
+            </div>
+            <div data-aos="zoom-in-down" class="skill-box">
+              <img src="assets/icon/tailwind.svg" alt="tailwind" />
+            </div>
+            <div data-aos="zoom-in-down" class="skill-box">
+              <img src="assets/icon/mysql.svg" alt="mysql" />
+            </div>
+            <div data-aos="zoom-in-down" class="skill-box">
+              <img src="assets/icon/github.svg" alt="github" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="project" class="project">
+      <div class="container">
+        <div class="content">
+          <h1 data-aos="zoom-in-down" data-aos-delay="300" class="title">
+            Projetos
+          </h1>
+
+          <div class="projects">
+            <div data-aos="zoom-in-down" data-aos-delay="300" class="card">
+              <img src="assets/project.png" alt="project" />
+
+              <div class="description">
+                <h1>Novaspace</h1>
+                <p>
+                  Projeto desenvolvido para apresentar informações sobre os planetas de forma visual e interativa, com design moderno, navegação simples e foco na organização clara.
+                </p>
+                <div class="action">
+                  <button>Github</button>
+                  <button>Demo</button>
+                </div>
+              </div>
+            </div>
+            <div data-aos="zoom-in-down" data-aos-delay="400" class="card">
+              <img src="assets/dashboard financeiro.jpg" alt="project" />
+
+              <div class="description">
+                <h1>Dashboard-Financeiro</h1>
+                <p>
+                  Controle de gastos e receitas, com visualização em gráficos, filtros por categoria e acompanhamento do saldo em tempo real em uma interface simples e responsiva.
+                </p>
+                <div class="action">
+                  <button>Github</button>
+                  <button>Demo</button>
+                </div>
+              </div>
+            </div>
+            <div data-aos="zoom-in-down" data-aos-delay="500" class="card">
+              <img src="assets/ecommerce.jpg" alt="project" />
+
+              <div class="description">
+                <h1>E-commerce (loja fictícia)</h1>
+                <p>
+                  Loja virtual fictícia com catálogo de produtos, página de detalhes e carrinho de compras funcional. Foco na organização do layout e navegação intuitiva.
+                </p>
+                <div class="action">
+                  <button>Github</button>
+                  <button>Demo</button>
+                </div>
+              </div>
+            </div>
+            <div data-aos="zoom-in-down" data-aos-delay="400" class="card">
+              <img src="assets/porsche.jpg" alt="project" />
+
+              <div class="description">
+                <h1>Aluguel de Carro</h1>
+                <p>
+                  Sistema de aluguel de carros com listagem de veículos, visualização de detalhes e simulação de reserva. Interface pensada para navegação simples, com filtros por modelo, preço e disponibilidade.
+                </p>
+                <div class="action">
+                  <button>Github</button>
+                  <button>Demo</button>
+                </div>
+              </div>
+            </div>
+            <div data-aos="zoom-in-down" data-aos-delay="400" class="card">
+              <img src="assets/devflix.jpg" alt="project" />
+
+              <div class="description">
+                <h1>DevFlix</h1>
+                <p>
+                  Plataforma inspirada na Netflix com catálogo de filmes e séries.Organizados por categorias, banner em destaque e páginas de detalhes. Consome dados de uma API para exibir capas, sinopses e avaliações em tempo real.
+                </p>
+                <div class="action">
+                  <button>Github</button>
+                  <button>Demo</button>
+                </div>
+              </div>
+            </div>
+            <div data-aos="zoom-in-down" data-aos-delay="500" class="card">
+              <img src="assets/cnagro.jpg" alt="project" />
+
+              <div class="description">
+                <h1>CN Agro</h1>
+                <p>
+                  É uma plataforma informativa voltada ao processo de cultivo da soja, apresentando etapas como preparo do solo, plantio, cuidados e colheita de forma clara, organizada e Com interface intuitiva e conteúdo organizado.
+                </p>
+                <div class="action">
+                  <button>Github</button>
+                  <button>Demo</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="content">
+          <h1 data-aos="zoom-in-down" data-aos-delay="300" class="title">
+            Contato
+          </h1>
+
+          <form
+            data-aos="zoom-in-down"
+            data-aos-delay="300"
+            class="contact-form"
+          >
+            <div class="input">
+              <input type="Nome" placeholder="Nome..." />
+              <input type="E-mail" placeholder="E-mail..." />
+              <input type="Telefone" placeholder="Telefone..." />
+              <input type="Assunto" placeholder="Assunto..." />
+            </div>
+            <textarea name="Mensagem" placeholder="Mensagem..."></textarea>
+            <button type="submit" class="send-btn">Enviar pelo WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div data-aos="fade-up" data-aos-duration="1000" class="container">
+        <div class="profile">
+          <div class="logo">
+            <img src="assets/logo.png" alt="logo" />
+            <a href="">Henrique Augusto</a>
+          </div>
+
+          <!-- Short About -->
+          <p>
+            Desenvolvedor Front-End | Em evolução para Full Stack
+          </p>
+
+          <!-- Social Media -->
+          <div class="social-media-container">
+            <div class="social-media">
+              <box-icon color="#fff" type="logo" name="instagram"></box-icon>
+            </div>
+            <div class="social-media">
+              <box-icon color="#fff" name="youtube" type="logo"></box-icon>
+            </div>
+            <div class="social-media">
+              <box-icon
+                color="#fff"
+                name="facebook-circle"
+                type="logo"
+              ></box-icon>
+            </div>
+            <div class="social-media">
+              <box-icon color="#fff" type="logo" name="tiktok"></box-icon>
+            </div>
+          </div>
+        </div>
+
+        <div class="link-container">
+          <div class="information">
+            <h1>Habilidades</h1>
+            <ul>
+              <li>
+                <a href="#skill">React.js</a>
+              </li>
+              <li>
+                <a href="#skill">Java</a>
+              </li>
+              <li>
+                <a href="#skill">JavaScript</a>
+              </li>
+              <li>
+                <a href="#skill">Tailwind CSS</a>
+              </li>
+              <li>
+                <a href="#skill">MySql</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="resource">
+            <h1>Tecnologia</h1>
+            <ul>
+              <li>
+                <a href="#">Integração com WhatsApp (wa.me API)</a>
+              </li>
+              <li>
+                <a href="#">Figma</a>
+              </li>
+              <li>
+                <a href="#">Git</a>
+              </li>
+              <li>
+                <a href="#">GitHub</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="navigation">
+            <h1>Navegação</h1>
+            <ul>
+              <li>
+                <a href="#">Início</a>
+              </li>
+              <li>
+                <a href="#about">Sobre</a>
+              </li>
+              <li>
+                <a href="#skill">Habilidades</a>
+              </li>
+              <li>
+                <a href="#project">Projetos</a>
+              </li>
+              <li>
+                <a href="#contact">Contato</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- Box Icon -->
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
